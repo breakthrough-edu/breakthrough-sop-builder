@@ -156,8 +156,7 @@ Two jobs. At Stage 2 this tells you which entry to open. At Stage 0 it is the pr
 **Inputs, in order of priority**
 
 1. **Business-Profile** at the wing root: what it sells, to whom, where, how big, how money comes in. Read it, do not ask for what is already written.
-2. **The one line industry description** recorded when the vault was set up. Second choice only: it is a preset, not a description of this business.
-3. **Ask the owner**, three questions, one at a time: what you sell and to whom, whether customers walk into premises, whether you hold stock or depend on machines. Two minutes, then stop.
+2. **Ask the owner**, three questions, one at a time: what you sell and to whom, whether customers walk into premises, whether you hold stock or depend on machines. Two minutes, then stop.
 
 **The admission test (this is the whole ballgame)**
 

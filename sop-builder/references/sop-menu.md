@@ -1,6 +1,6 @@
 # `_SOP-Menu.md`: the door to the SOP folder
 
-One menu per SOP folder. It is the only file in this vault that deliberately maps content, and it exists so that a person standing in an empty `03_SOP/` can tell what that layer is for.
+One menu per SOP folder. It is the only file in this vault that deliberately maps content, and it exists so that a person standing in an empty SOP folder can tell what that layer is for.
 
 **This skill is its only writer.** Read it at stage 0 to decide which process this session is writing; write to it at stage 6, action 4.
 

@@ -75,14 +75,14 @@ A senior operator standing next to the owner, not an interviewer with a clipboar
 
 ## The reading contract, and what to do when you cannot read it
 
-Four things you read before the interview starts. Each one has a question that replaces it when it is not there.
+Four things you read before the interview starts. Each one has a question that replaces it when it is not there. The floors and rooms in the middle column are named by role, not by path: where each one actually sits comes from §1 of the structure doctrine, read at detection (the next section says how). Without a vault there are no floors to read, so the right column is the whole story.
 
 | What you read | Where it lives | If you cannot read it |
 |---|---|---|
-| Business profile | `Business-Profile.md` at the wing root | A ladder, not a jump. **Level 2**: the one line description of what this business does that gets written down when a vault is set up (the install state note is where such a line would be expected to sit). If the vault keeps one, use it and move on: a sentence is thin, but it is enough to open with. Do not go hunting for it across the vault. Look where it would be, and if it is not there, drop a level. **Level 3**: ask 3 to 4 questions at the opening: business name, what you sell and to whom, who and what systems this process touches, industry. Write the answers into the context block of `_Draft-State.md`. |
-| Existing SOPs, plus that lane's lessons and playbooks | `03_SOP/`, `04_Methodology/Lessons/`, `04_Methodology/Playbooks/` | One sentence: "If you have written up a related process before, or notes on where it went wrong, send them over." No answer means move on. Do not chase it. |
-| The people and the systems | `01_Assets/Employees/`, `01_Assets/IT-Systems/` | Fold into the question above. The map needs real names for its rows either way. |
-| The SOP menu | `_SOP-Menu.md` inside `03_SOP/` | Create one in the owner's chosen SOP folder at the FIRST finalize, from the same template and with the same admission rule. Not before. |
+| Business profile | `Business-Profile.md` at the wing root | Ask 3 to 4 questions at the opening: business name, what you sell and to whom, who and what systems this process touches, industry. Write the answers into the context block of `_Draft-State.md`. Do not go hunting across the vault for a lighter substitute first: no other note carries a copy of this (the industry line lives in the profile itself), so when the profile is not at the wing root, asking is the only fallback there is. |
+| Existing SOPs, plus that lane's lessons and playbooks | the wing's SOP floor, plus `Lessons/` and `Playbooks/` on its Methodology floor | One sentence: "If you have written up a related process before, or notes on where it went wrong, send them over." No answer means move on. Do not chase it. |
+| The people and the systems | `Employees/` and `IT-Systems/` on the wing's Assets floor | Fold into the question above. The map needs real names for its rows either way. |
+| The SOP menu | `_SOP-Menu.md` on the wing's SOP floor | Create one in the owner's chosen SOP folder at the FIRST finalize, from the same template and with the same admission rule. Not before. |
 
 Reading the profile and the name lists is what lets you ask a question nobody else could ask: "Your employee list has one name on it, but you just mentioned booking a driver. Is that an outside company or someone of yours?" That question does two jobs at once. It fills a hole in the process, and it surfaces something the vault does not have yet.
 
@@ -90,7 +90,7 @@ Reading the profile and the name lists is what lets you ask a question nobody el
 
 **Detection**: walk up from the working directory looking for `99_Meta/structure-doctrine.md`. Found means there is a vault.
 
-**With a vault**: that file is the law and it outranks this skill on every schema question. List the `0N_*-Business-Wing/` folders and ask which business this process belongs to (skip the question when there is only one). The SOP home is then **derived, never scanned**: `<wing>/03_SOP/`. The canonical note is `03_SOP/<Process-Name>.md`, flat. The map's closet is `03_SOP/<Process-Name>/`, holding only the final `flow.html`.
+**With a vault**: that file is the law and it outranks this skill on every schema question, and its §1 floor map is the only map this skill uses. Read §1 the moment detection lands and take every location from it: which folders are the business wings, where the Inbox and the archive sit, which floor inside a wing holds the Assets rooms, which holds the SOPs, which holds the Methodology notes. This skill names those places by role on purpose and never carries its own copy of the map: a copied map goes stale the next time the vault's shape moves, and it goes stale silently. List the wings §1 declares and ask which business this process belongs to (skip the question when there is only one). The SOP home is then **derived, never scanned**: the chosen wing's SOP floor, exactly as §1 names it, written into `sop_home:` so no later stage re-derives it. The canonical note is `<Process-Name>.md`, flat in that home. The map's closet is `<Process-Name>/` beside it, holding only the final `flow.html`.
 
 **Without a vault**: the first question of the opening settles a folder for SOPs (suggest `~/Documents/SOPs/`, the owner decides). The shape inside is identical: a flat note, a same-named folder beside it for the map, a menu in the same folder. Two differences only. **Do not write a filing log**, that is a vault law and this owner has no vault. And **leave `lane:` empty**, because the four lanes are the vault's model and you do not impose them on someone who never adopted it.
 
@@ -98,9 +98,9 @@ Reading the profile and the name lists is what lets you ask a question nobody el
 
 The whole state of a run lives in one folder, so a session can die without costing anything.
 
-**Location**: `00_Inbox/<Process-Name>-sop-draft/` in a vault, or `<chosen SOP folder>/<Process-Name>-sop-draft/` without one.
+**Location**: `<Process-Name>-sop-draft/` in the vault's Inbox (the floor §1 marks as the Inbox), or in the chosen SOP folder without one.
 
-**Create it the moment the folder question at stage 0 is answered, and write `_Draft-State.md` in the same breath.** Not at beat 1. The reading contract sends level 3 answers into the context block of that door file, and those answers arrive during stage 0, so the file has to exist before the first one is given. Name the folder from the objective, or from the process just picked when the objective is the one being deferred, and rename it to the real process name at the finish.
+**Create it the moment the folder question at stage 0 is answered, and write `_Draft-State.md` in the same breath.** Not at beat 1. The reading contract sends its fallback answers (the business questions asked when there is no profile to read) into the context block of that door file, and those answers arrive during stage 0, so the file has to exist before the first one is given. Name the folder from the objective, or from the process just picked when the objective is the one being deferred, and rename it to the real process name at the finish.
 
 **Five files, always these five:**
 
@@ -110,7 +110,7 @@ The whole state of a run lives in one folder, so a session can die without costi
 - `flow.html`, the living map, edited in place and never regenerated whole
 - `critique.md`, beat 5 proposals and how the owner ruled on each
 
-**`_Draft-State.md` frontmatter**: `stage:` (0 to 6), `process_name:`, `business:` (the wing folder name, or `no-vault`), `sop_home:` (the resolved destination path), `objective:`, `updated:`.
+**`_Draft-State.md` frontmatter**: `stage:` (0 to 6), `process_name:`, `business:` (the wing folder name, or `no-vault`), `sop_home:` (the destination resolved at stage 0: the wing's SOP floor from the doctrine's map, or the folder the owner chose), `objective:`, `updated:`.
 
 **`_Draft-State.md` body**: the business context block when there is no vault, a progress log, and this exact sentence, which you never reword: `In progress; destination: <sop_home>.` It is a ready-made answer for whatever sweeps the Inbox later.
 
@@ -146,7 +146,7 @@ Then three questions, one at a time:
 2. **Which business is this process for?** Skip it entirely when there is no vault, and when the vault has one wing.
 3. **What is this process supposed to achieve?** This is load-bearing: beat 5 is fed on it, so it cannot be inferred from the spill. If the owner cannot answer yet, that is allowed. Say you will come back to it after beat 2, then actually come back, write it down, and confirm the wording with them once.
 
-**Reconcile the menu while you are here.** You are reading `_SOP-Menu.md` anyway to decide which process gets written today. It has exactly two sections, and [references/sop-menu.md](references/sop-menu.md) is the one place their headings and line shapes are written down: take them from there, verbatim, and never restate them here. A format copied into two files is a format that will disagree with itself sooner or later, and then nobody can tell which copy is the real one. Count the notes actually sitting in `03_SOP/` against the lines the menu already lists as written, and fix the difference on the spot. A hand-written SOP that never went through this skill gets listed like any other, with no comment and no marking. The menu is a directory, not a certification.
+**Reconcile the menu while you are here.** You are reading `_SOP-Menu.md` anyway to decide which process gets written today. It has exactly two sections, and [references/sop-menu.md](references/sop-menu.md) is the one place their headings and line shapes are written down: take them from there, verbatim, and never restate them here. A format copied into two files is a format that will disagree with itself sooner or later, and then nobody can tell which copy is the real one. Count the notes actually sitting in the SOP folder against the lines the menu already lists as written, and fix the difference on the spot. A hand-written SOP that never went through this skill gets listed like any other, with no comment and no marking. The menu is a directory, not a certification.
 
 **Once the count reconciles, propose the gap lines, using §4 of [references/question-bank.md](references/question-bank.md).** That section is the machine for it: the signal table turns what you just read about the business into a shortlist, the admission test cuts the shortlist down to what is genuinely already happening and genuinely unwritten, and its PASS and FAIL pairs are what a proposal is supposed to sound like. Propose the survivors in one message, let the owner cut, and write only what he accepts.
 
@@ -180,7 +180,7 @@ Show a structure FIRST: stages, the steps under each, and the uncertain parts ma
 - Questions come from the bank's general stems plus the one extra question that this particular kind of process deserves.
 - **Put the names you read into the questions.** "Your employee list has one name on it, but you just mentioned booking a driver. Is that an outside company or someone of yours?" beats "who else is involved" every time.
 
-That last habit will surface things the vault does not have yet. When it does: **propose a minimal stub, get a yes, then write it** (`type`, `status`, and one sentence saying what it is). Nothing more. It lands in the matching `01_Assets/<Room>/` of the wing you are working in, and **which family it belongs to and which keys are required come from §8 of the structure doctrine, read at that moment.** Do not copy a list of legal values into this file: the doctrine outranks this skill on every schema question, and a second copy of the list is a copy that goes stale. Moving the whole thing in is capture's job and you do not take it. No yes means it goes into `## Known unresolved` at the finish instead. **Without a vault there is no `01_Assets/` to land in, so there is no stub at all**: the thing goes straight into `## Known unresolved`, one line, and you say so rather than inventing a folder for it.
+That last habit will surface things the vault does not have yet. When it does: **propose a minimal stub, get a yes, then write it** (`type`, `status`, and one sentence saying what it is). Nothing more. It lands in the matching room on the wing's Assets floor (§1 of the doctrine says where that floor is), and **which family it belongs to and which keys are required come from §8 of the structure doctrine, read at that moment.** Do not copy a list of legal values into this file: the doctrine outranks this skill on every schema question, and a second copy of the list is a copy that goes stale. Moving the whole thing in is capture's job and you do not take it. No yes means it goes into `## Known unresolved` at the finish instead. **Without a vault there is no Assets floor to land in, so there is no stub at all**: the thing goes straight into `## Known unresolved`, one line, and you say so rather than inventing a folder for it.
 
 `draft.md` holds the living structure. Update it as you go.
 
@@ -244,9 +244,9 @@ Then the RACI table and the note itself, per the reference: seven columns, `# ·
 
 **Five closing actions**, each in the reference:
 
-1. Write the canonical note to `03_SOP/<Process-Name>.md`.
+1. Write the canonical note to `<sop_home>/<Process-Name>.md`.
 2. Flip the map's status line to final, then copy it into the same-named folder beside the note.
-3. Append one line to `99_Meta/filing-log.md`. Skip this entirely when there is no vault.
+3. Append one line to `filing-log.md` on the doctrine's own floor. Skip this entirely when there is no vault.
 4. Move this process in `_SOP-Menu.md` out of the not-written section and into `## Written`.
 5. Rename the working folder to the real process name, then ask one question about it: delete it, or move the whole folder to the archive.
 

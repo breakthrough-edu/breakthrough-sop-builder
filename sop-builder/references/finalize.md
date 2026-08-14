@@ -147,8 +147,10 @@ tags: []
 <!--
 How to fill this in (only what §8 of the structure doctrine does not already say)
 
-Filename is the process name, plain, in the folder `03_SOP/`. The swimlane HTML lives in
-`03_SOP/<Process-Name>/` next to it: this note is the address, that folder is its closet.
+Filename is the process name, plain, flat in the SOP folder this note sits in (with a vault that
+is the wing's SOP floor; the doctrine's floor map, not this comment, says where that is). The
+swimlane HTML lives in `<Process-Name>/` next to it: this note is the address, that folder is its
+closet.
 
 lane: multi-value, from the closed list deliver / grow / run / build. A process that serves a
   named customer is deliver; if it would still exist with zero growth, it is run. Leave empty
@@ -173,11 +175,11 @@ so write "None" rather than leaving it blank, or the next reader will think it w
 
 ## 4 · Filing: five actions, in order
 
-1. **Write the note** to `03_SOP/<Process-Name>.md`, flat, using the template above.
-2. **Put the final swimlane** in `03_SOP/<Process-Name>/`. Before copying it, flip its status line to `Final · the canonical SOP is the md next door: <Process-Name>.md`. The status line is the element with `id="flow-status"` in `flow.html`, and it is the only thing you touch: `id="flow-version"` next to it is the version line, which keeps whatever round number stage 4 left it on. That folder holds the final drawing only.
-3. **Append one line to `99_Meta/filing-log.md`**: date, what, where, which rule decided it.
+1. **Write the note** to `<sop_home>/<Process-Name>.md`, flat, using the template above. `sop_home:` in `_Draft-State.md` carries the destination that stage 0 resolved from the doctrine's floor map (or the folder the owner chose, without a vault); use it as it stands, do not re-derive it here.
+2. **Put the final swimlane** in `<sop_home>/<Process-Name>/`. Before copying it, flip its status line to `Final · the canonical SOP is the md next door: <Process-Name>.md`. The status line is the element with `id="flow-status"` in `flow.html`, and it is the only thing you touch: `id="flow-version"` next to it is the version line, which keeps whatever round number stage 4 left it on. That folder holds the final drawing only.
+3. **Append one line to `filing-log.md`**, which lives on the doctrine's own floor (the folder detection found the doctrine in): date, what, where, which rule decided it.
 4. **Update `_SOP-Menu.md`**: move this process out of `## Happening but not written` and into `## Written`, as `- [[<Process-Name>]] · lane: <value>`. If it was never in the gap section, just add the line. See `sop-menu.md` for the file itself.
-5. **Rename the working folder to `<Process-Name>-sop-draft` if it is still carrying the name it was given at stage 0, then ask one question about it**: delete it, or move the whole folder to the archive (`98_Archive/` in a vault; without one there is no such folder, so ask the user to name the one they want). Do not decide this for them, and do not leave it sitting in `00_Inbox/` unanswered.
+5. **Rename the working folder to `<Process-Name>-sop-draft` if it is still carrying the name it was given at stage 0, then ask one question about it**: delete it, or move the whole folder to the archive (the floor §1 of the doctrine marks as the archive, in a vault; without one there is no such folder, so ask the user to name the one they want). Do not decide this for them, and do not leave it sitting in the Inbox unanswered.
 
 Then close by telling them where the note is and what the next person would do with it.
 
