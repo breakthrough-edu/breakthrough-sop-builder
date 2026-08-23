@@ -1,4 +1,4 @@
-# SOP Builder
+# Breakthrough SOP Builder
 
 **The process is already in your head. This gets it onto paper without asking you to write.**
 
@@ -7,7 +7,7 @@ A Claude Code skill that turns one process a business owner performs by feel int
 ## Install
 
 ```bash
-npx skills add breakthrough-edu/sop-builder
+npx skills add breakthrough-edu/breakthrough-sop-builder
 ```
 
 Then open Claude Code and say:
