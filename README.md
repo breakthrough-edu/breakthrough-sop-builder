@@ -38,3 +38,5 @@ Findings you declined are written down too, not dropped. They are still there th
 ## License
 
 MIT. Built and maintained by [Breakthrough EDU](https://github.com/breakthrough-edu).
+
+This skill directs an AI agent running on your machine to read and modify your own files. Review what it proposes before approving it, keep backups of anything you care about, and note that everything here is provided as is, without warranty of any kind (see LICENSE).
