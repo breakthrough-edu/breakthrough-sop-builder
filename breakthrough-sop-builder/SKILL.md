@@ -2,16 +2,13 @@
 name: breakthrough-sop-builder
 description: >
   Turn a process that lives in the owner's head into a written SOP their staff
-  can actually follow. Six beats over 40 to 60 minutes: you talk, I organize, we
-  draw a swimlane map in the browser, you fix it, a fresh pair of eyes pokes
-  holes, we lock it. The result is one markdown note carrying a step-by-step
-  RACI table, with the map filed beside it. MUST trigger when the user says
-  "write an SOP", "write me an SOP", "make this an SOP", "turn this into an
-  SOP", "document this process", "document how we do this", "write down our
-  process", "SOP for <anything>", "帮我写 SOP", "写一份 SOP", "把流程变成 SOP",
-  "把这个流程写下来", "记录一下这个流程". Works with or without a second-brain
-  vault; without one it asks for the context it cannot read. NOT for setting up
-  a second brain, building a vault, capturing a business into rooms, weekly
+  can actually follow: one guided sitting ending in a markdown note with a
+  step-by-step RACI table and a swimlane map filed beside it. Works with or
+  without a second-brain vault. Use when the user wants a process documented
+  as an SOP ("write an SOP", "document this process", "SOP for <anything>",
+  "帮我写 SOP", "把流程变成 SOP"), and when they resume a draft left
+  mid-sitting ("continue the SOP", "接着上次那个 SOP"). NOT for setting up a
+  second brain, building a vault, capturing a business into rooms, weekly
   maintenance, or giving an AI a persona: those belong to the my-second-brain
   skill, which is installed and updated separately from this one.
 ---
