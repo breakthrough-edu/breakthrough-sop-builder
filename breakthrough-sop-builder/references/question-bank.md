@@ -2,18 +2,19 @@
 
 Ammunition for Stage 2 (Organize), plus the proposal pool used at Stage 0 (Opening).
 
-An SOP records how the process happens **today**, the honest version, not the ideal version. Process types are named by **intent** (what the process achieves), never by department: the owner does not think in departments, and nothing in the destination folder files by them.
+An SOP's Before records how the process happens **today**, the honest version, not the ideal version. This file serves the upper half, which grills today until it is complete. (The ideal version is the After, worked out in the lower half by two fresh agents; it grows only out of steps that really happen today. [resolve.md](resolve.md) and [data-flow.md](data-flow.md) say how.) Process types are named by **intent** (what the process achieves), never by department: the owner does not think in departments, and nothing in the destination folder files by them.
 
 **Where this file gets used**
 
 - **Stage 2, mainly.** The six stems in section 1 drive the interview; the entry in section 3 supplies what to listen for and the one extra question that process needs.
-- **Stage 5 borrows section 2.** The fresh agent runs its own prompt, but these are the angles that pay.
+- **Stage 5 borrows section 2.** The two fresh agents run their own prompts, but these are the angles that pay.
+- **Stage 2 closes with section 2b.** The twelve gap probes, asked before the gate, because the two fresh agents cannot ask the owner anything.
 - **Stage 0 uses section 4** to decide which processes to propose into the menu's gap section.
 
 **Field rules (the stage script lives in SKILL.md; this file is only the ammunition)**
 
 - One question at a time. A list of five questions gets you an answer to the first one.
-- Five questions per round maximum, then play a version back before the next round. This is a cap per round, not a cap per session.
+- Play a version back after every five questions. That is pacing, not a cap: the upper half has no limit on the number of questions, data questions included, because a hole left in today's workflow damages everything built on it later.
 - **Put real names into the questions.** Read the Employees and IT-Systems lists first, then ask holding the names: "Your staff list has exactly one name on it, Ah Ming, but you just said you call for a lorry. Is that an outside transporter or one of yours?" A named question also flushes out what the vault is missing (that transporter has no record yet), which is the moment to propose a stub.
 
 ---
@@ -29,7 +30,7 @@ An SOP records how the process happens **today**, the honest version, not the id
 
 Stems 1 and 6 are load bearing twice: they are also the start event and the finish test the Stage 6 gate checks for, which is exactly why they are stems and not afterthoughts.
 
-Stem 4 feeds the `## Only the owner can do` section of the finished SOP. ⛔ Do not ask the owner to count them. The count ("N of these M steps only you can do") is computed at Stage 5, never filled in by hand.
+Stem 4 feeds the `## Only the owner can do` section of the finished SOP. ⛔ Do not ask the owner to count them. The count ("N of these M steps only you can do") is computed by the critic at Stage 5, never filled in by hand.
 
 ---
 
@@ -40,6 +41,39 @@ Stem 4 feeds the `## Only the owner can do` section of the finished SOP. ⛔ Do 
 - **The most-often-wrong step** is usually the least documented one. That correlation is worth saying out loud.
 
 ⛔ Name what you see, do not fix it in the same breath. A process with zero only-you steps is not a failed capture, it is the finding: this one can be handed over whole, today.
+
+---
+
+## 2b · Universal gap probes (asked of every process, at the end of stage 2)
+
+Twelve questions about today, none of them tied to a trade. They are asked here because nobody can ask them later: the two fresh agents at stage 5 propose and never question the owner, so whatever they need to know about these gaps has to stand in the Before before it locks. The same twelve, under the same numbers, are what the critic tests the proposal against ([resolve-method.md](resolve-method.md) section 5).
+
+**How to ask them**
+
+- When the structure is whole and every record has a home today, go down the list once, before the gate.
+- One question at a time, and **only where the Before does not already answer it**. A probe whose subject this process does not have is skipped without a word (no money moves in it: G1, G2 and G7 are not asked).
+- Ask about today, as a fact, with the owner's own names and nouns in the question. Never "should there be": that is a suggestion, and suggestions belong to the lower half.
+- **Where the answer lands.** Something that really happens is a step, or a record, and goes into the structure. "Nobody" is a line in the `Gaps today` table, in his words: what nobody checks, and how it is noticed today. What happens on a bad day (G8, G12) is a special case. "I would have to ask <a staff member>" follows the rule for holes only staff can fill (SKILL.md, Stage 2).
+- ⛔ Name the gap and go on. Do not fix it, and do not hint at a fix: the After is not designed in this half.
+- The numbers G1 to G12 belong to this checklist; they are not the row numbers of the `Gaps today` table.
+- The probe sentences here and in resolve-method.md section 5 are the same sentences. Change one, change the other.
+
+| # | Gap | Probe (about today) |
+|---|---|---|
+| G1 | Money in parts | Is it ever paid in more than one go: a deposit, a balance, instalments, a refund? |
+| G2 | Money before the document | Does money ever arrive before the document that asks for it exists? |
+| G3 | Document against document | When a second document answers a first (an order against a quote, a delivery against an order), who compares them, and what happens when the first is revised? |
+| G4 | Can we, before we promise | Who checks that it can be done and what it costs before the customer is told yes? |
+| G5 | The other side goes quiet | When the customer or supplier does not answer, who notices, after how long, and what do they do? |
+| G6 | What the other side sent back | Where do their confirmations, invoices and receipts go? Who else needs to see them? |
+| G7 | Proof against the source | When someone shows proof (a slip, a screenshot), what is it checked against? |
+| G8 | Cannot, cancel, undo | What happens when it cannot be done after all, or is cancelled, or was done wrong? |
+| G9 | What we sent | Is what went out to the customer kept somewhere a second person can read? |
+| G10 | Made where, approved where | Is outward content approved at the step that makes it, or only at the step that sends it? |
+| G11 | Same thing twice | What stops the same order, slip or invoice being entered twice? |
+| G12 | The person is away | For each step only one person can do: what happens on the day they are off? |
+
+G12's answer is written down as it is given. ⛔ Do not propose a stand-in for the person in this half.
 
 ---
 
@@ -195,7 +229,7 @@ A process qualifies for `## Happening but not written` only when BOTH hold:
 **Procedure**
 
 1. Read the inputs, then shortlist from the table. Shortlisting is a guess about what exists, not a finding.
-2. **Confirm each one against the admission test before it becomes a proposal.** One question does it: "Does this happen already, and is it written down anywhere?" A shortlist entry that fails either half is dropped silently, ⛔ not listed as a gap and ⛔ not argued for.
-3. Propose the survivors to the owner, in one message, and let the owner cut. Five is a sensible ceiling for one sitting; the same reason the Stage 2 rounds and the Stage 5 findings are capped, a long list gets skimmed instead of decided.
+2. **Confirm each one against the admission test before it becomes a proposal.** Two single questions, one per turn: "Does this happen already?", and only on a yes, "Is it written down anywhere?" A shortlist entry that fails either one is dropped silently, ⛔ not listed as a gap and ⛔ not argued for.
+3. Propose the survivors to the owner, in one message, and let the owner cut. Five is a sensible ceiling for one sitting: a long list of processes to write gets skimmed instead of decided. (This caps proposals for the menu, not questions about a process.)
 4. Write only what the owner accepts. Each accepted line needs three things: the process name, one sentence saying what it is in this business (the owner's own words where they exist), and who proposed it. The line format itself belongs to `sop-menu.md`; do not invent a second one here.
 5. A process the owner declines is declined, not parked. It can come back the next time the skill runs and the business has changed.
